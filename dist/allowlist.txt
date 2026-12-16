@@ -2,7 +2,7 @@
 ! Title: AdRules 白名单（AdGuard 可用例外规则）
 ! Description: 由 AdRules mod/rules/dns-allowlist.txt 转换而来的 @@ 例外规则。
 ! Homepage: https://github.com/0Neon0/adguard-merged-rules
-! Last modified: 2026-12-15 23:57:51 UTC
+! Last modified: 2026-12-16 14:59:12 UTC
 ! 例外条数: 166
 !
 @@||7x24s.com^
