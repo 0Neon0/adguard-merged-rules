@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18 10:13:46 UTC",
+  "generated_at": "2026-12-18 20:15:13 UTC",
   "sources": {
     "adrules": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
     "hagezi": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
     "allowlist": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/mod/rules/dns-allowlist.txt"
   },
-  "blocking_domains": 379260,
+  "blocking_domains": 379415,
   "blocking_wildcards": 414,
   "blocking_regexes": 27,
-  "blocking_total": 379701,
-  "before_merge_total": 464654,
-  "duplicates_removed": 85394,
+  "blocking_total": 379856,
+  "before_merge_total": 464878,
+  "duplicates_removed": 85463,
   "exception_rules": 166,
   "exceptions_from_plain_domains": 163,
   "exceptions_from_regex": 3,
@@ -18,7 +18,7 @@
   "unparsed_rules": 0,
   "per_source": {
     "adrules": {
-      "domains": 228158,
+      "domains": 228382,
       "wildcards": 414,
       "regexes": 27
     },
@@ -28,6 +28,6 @@
       "regexes": 0
     }
   },
-  "merged_lines": 379897,
-  "merged_bytes": 9061970
+  "merged_lines": 380052,
+  "merged_bytes": 9065448
 }
